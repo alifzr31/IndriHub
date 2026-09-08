@@ -115,5 +115,5 @@ Aplikasi ini menggunakan perizinan (_permissions_) granular. Saat aplikasi baru 
 ---
 
 <div align="center">
-  Dibuat dengan ❤️ untuk operasional yang lebih baik.
+  Alif ZR © 2026
 </div>
